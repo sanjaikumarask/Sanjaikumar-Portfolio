@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sanjai Kumar | DevOps Engineer</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b1120;
+    color: #e2e8f0;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #111827;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.menu {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+section {
+    padding: 80px 8%;
+    scroll-margin-top: 70px;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: radial-gradient(
+        ellipse at top right,
+        #164e63,
+        #0b1120 65%
+    );
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 75px);
+    line-height: 1.2;
+}
+
+.highlight {
+    color: #38bdf8;
+}
+
+.hero h2 {
+    margin: 15px 0;
+    color: #94a3b8;
+}
+
+.hero p {
+    max-width: 700px;
+    margin-bottom: 25px;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #38bdf8;
+    color: #0b1120;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.btn:hover {
+    background: #7dd3fc;
+}
+
+.outline {
+    background: transparent;
+    border: 1px solid #38bdf8;
+    color: #38bdf8;
+}
+
+.title {
+    font-size: 32px;
+    color: #38bdf8;
+    margin-bottom: 30px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #111827;
+    padding: 25px;
+    border: 1px solid #263449;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+.card h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.tag {
+    background: #1e293b;
+    color: #7dd3fc;
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.card ul {
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact .buttons {
+    justify-content: center;
+    margin-top: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #111827;
+    color: #94a3b8;
+}
+
+@media (max-width: 768px) {
+    nav {
+        padding: 15px 5%;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #111827;
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    section {
+        padding: 55px 5%;
+    }
+
+    .hero {
+        min-height: 80vh;
+    }
+}
+
+@media (max-width: 480px) {
+    .buttons {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#" class="logo">&lt;Sanjai /&gt;</a>
+
+    <button class="menu" id="menuButton"
+        aria-label="Toggle navigation"
+        aria-expanded="false">☰</button>
+
+    <ul id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero" id="home">
+
+    <p class="highlight">Hello, I'm</p>
+
+    <h1>Sanjai Kumar A<span class="highlight">.</span></h1>
+
+    <h2>Junior DevOps Engineer | Python Developer</h2>
+
+    <p>
+        Building containerized applications, automated CI/CD
+        pipelines, cloud infrastructure and reliable
+        software delivery systems.
+    </p>
+
+    <div class="buttons">
+        <a href="#projects" class="btn">View Projects</a>
+
+        <a href="resume.pdf" download class="btn outline">
+            Download Resume
+        </a>
+
+        <a href="https://github.com/sanjaikumarask"
+           target="_blank" rel="noopener"
+           class="btn outline">GitHub</a>
+    </div>
+
+</section>
+
+<section id="about">
+    <h2 class="title">About Me</h2>
+
+    <p>
+        I am a Python Backend Developer transitioning into
+        DevOps Engineering with experience in containerized
+        Python applications, Linux, Docker, cloud technologies,
+        CI/CD and infrastructure automation.
+    </p>
+
+    <br>
+
+    <p>
+        My goal is to build secure, scalable and reliable
+        infrastructure while automating software deployment
+        and monitoring processes.
+    </p>
+</section>
+
+<section id="skills">
+
+    <h2 class="title">Technical Skills</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Cloud Computing</h3>
+            <p>AWS, ECS, ECR, Fargate, RDS, VPC, IAM,
+               ALB, CloudWatch</p>
+        </div>
+
+        <div class="card">
+            <h3>CI/CD & GitOps</h3>
+            <p>GitHub Actions, Jenkins Fundamentals,
+               ArgoCD, Git, GitHub</p>
+        </div>
+
+        <div class="card">
+            <h3>Containerization</h3>
+            <p>Docker, Docker Compose, Kubernetes,
+               Helm, HPA</p>
+        </div>
+
+        <div class="card">
+            <h3>Infrastructure as Code</h3>
+            <p>Terraform, Infrastructure Automation</p>
+        </div>
+
+        <div class="card">
+            <h3>Monitoring</h3>
+            <p>Prometheus, Grafana, CloudWatch,
+               Health Checks, Logging</p>
+        </div>
+
+        <div class="card">
+            <h3>Linux & Scripting</h3>
+            <p>Ubuntu, Linux, Bash, Python,
+               SQL, Nginx, Gunicorn</p>
+        </div>
+
+        <div class="card">
+            <h3>Backend Development</h3>
+            <p>FastAPI, Django, REST APIs,
+               Celery, pytest</p>
+        </div>
+
+        <div class="card">
+            <h3>Database & Messaging</h3>
+            <p>PostgreSQL, Redis, Apache Kafka,
+               Alembic</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="experience">
+
+    <h2 class="title">Work Experience</h2>
+
+    <div class="card">
+
+        <h3>Python Backend Developer</h3>
+
+        <p>Wentrite Technology</p>
+
+        <ul>
+            <li>Built Docker-based application environments.</li>
+            <li>Configured Nginx reverse proxy services.</li>
+            <li>Worked with PostgreSQL, Redis and Celery.</li>
+            <li>Implemented application health checks.</li>
+            <li>Managed database schema migrations.</li>
+            <li>Developed secure REST APIs using Python.</li>
+            <li>Used Git and GitHub for version control.</li>
+        </ul>
+
+    </div>
+</section>
+
+<section id="projects">
+
+    <h2 class="title">DevOps Projects</h2>
+
+    <div class="grid">
+
+        <div class="card">
+
+            <h3>AWS Cloud Deployment Automation</h3>
+
+            <p>
+                Containerized Python API deployment
+                using AWS infrastructure, Terraform
+                and automated CI/CD pipelines.
+            </p>
+
+            <ul>
+                <li>Dockerized FastAPI, PostgreSQL and Redis.</li>
+                <li>GitHub Actions CI/CD workflow.</li>
+                <li>Amazon ECR image registry.</li>
+                <li>Terraform infrastructure provisioning.</li>
+                <li>ECS Fargate and RDS deployment.</li>
+                <li>CloudWatch monitoring and alarms.</li>
+            </ul>
+
+            <div class="tags">
+                <span class="tag">AWS</span>
+                <span class="tag">Terraform</span>
+                <span class="tag">Docker</span>
+                <span class="tag">GitHub Actions</span>
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Event-Driven Kubernetes Microservices</h3>
+
+            <p>
+                Event-driven Python microservices using
+                Apache Kafka and Kubernetes with GitOps,
+                monitoring and autoscaling.
+            </p>
+
+            <ul>
+                <li>Python Kafka producer and consumer.</li>
+                <li>Kubernetes deployments and services.</li>
+                <li>Helm chart configuration.</li>
+                <li>Prometheus and Grafana monitoring.</li>
+                <li>Horizontal Pod Autoscaler.</li>
+                <li>ArgoCD GitOps deployment.</li>
+            </ul>
+
+            <div class="tags">
+                <span class="tag">Kubernetes</span>
+                <span class="tag">Kafka</span>
+                <span class="tag">Helm</span>
+                <span class="tag">ArgoCD</span>
+                <span class="tag">Grafana</span>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section id="education">
+
+    <h2 class="title">Education</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Master of Computer Applications</h3>
+            <p>KGISL Institute of Information Management</p>
+            <p>2023 – 2025</p>
+            <p>CGPA: 8.0/10</p>
+        </div>
+
+        <div class="card">
+            <h3>B.Sc. Physics</h3>
+            <p>Srinivasan College of Arts and Science</p>
+            <p>2020 – 2023</p>
+            <p>CGPA: 8.0/10</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+
+    <h2 class="title">Let's Connect</h2>
+
+    <p>Open to Junior DevOps and Cloud Engineering opportunities.</p>
+
+    <p>Chennai, Tamil Nadu, India</p>
+
+    <div class="buttons">
+
+        <a href="mailto:sanjairohit264@gmail.com"
+           class="btn">Email Me</a>
+
+        <a href="https://github.com/sanjaikumarask"
+           target="_blank" rel="noopener"
+           class="btn outline">GitHub</a>
+
+        <a href="https://linkedin.com/in/sanjai-kumar-a-671133359"
+           target="_blank" rel="noopener"
+           class="btn outline">LinkedIn</a>
+
+    </div>
+</section>
+
+<footer>
+    © <span id="year"></span> Sanjai Kumar A.
+    All rights reserved.
+</footer>
+
+<script>
+const menuButton = document.getElementById("menuButton");
+const navLinks = document.getElementById("navLinks");
+
+menuButton.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("active");
+    menuButton.setAttribute("aria-expanded", isOpen);
+});
+
+document.querySelectorAll("#navLinks a").forEach(link => {
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+        menuButton.setAttribute("aria-expanded", "false");
+    });
+});
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
