@@ -1074,75 +1074,27 @@ footer {
             </div>
 
             <div class="grid-2">
-                <article class="card project-card">
-                    <h3>AWS Cloud Deployment Automation</h3>
-                    <p class="project-desc">
-                        Containerized Python API deployment using AWS
-                        infrastructure, Terraform, and automated CI/CD
-                        pipelines.
-                    </p>
-
-                    <ul class="styled-list">
-                        <li>Dockerized FastAPI, PostgreSQL, and Redis.</li>
-                        <li>GitHub Actions CI/CD workflow.</li>
-                        <li>Amazon ECR image registry.</li>
-                        <li>Terraform infrastructure provisioning.</li>
-                        <li>ECS Fargate and RDS deployment.</li>
-                        <li>CloudWatch monitoring and alarms.</li>
-                    </ul>
-
-                    <div class="tags">
-                        <span class="tag tag-accent">AWS</span>
-                        <span class="tag tag-accent">Terraform</span>
-                        <span class="tag tag-accent">Docker</span>
-                        <span class="tag tag-accent">GitHub Actions</span>
-                    </div>
-                </article>
-
-                <article class="card project-card">
-    <h3>AWS Cloud DevOps Platform — CI/CD &amp; GitOps</h3>
-
-    <p class="project-desc">
-        Hands-on DevOps implementation covering Docker,
-        AWS, infrastructure automation, configuration
-        management, CI/CD and GitOps.
-    </p>
-
-    <p style="color: var(--accent-text); margin-bottom: 16px;">
-        Status: In Progress
-    </p>
-
-    <ul class="styled-list">
-        <li>Containerized Flask application using Docker.</li>
-        <li>Validated non-root container execution and HTTP health.</li>
-        <li>Implemented Git branching and repository management.</li>
-        <li>Verified Terraform authentication with AWS.</li>
-        <li>Configured and tested Ansible connectivity.</li>
-        <li>Verified Amazon ECR registry access.</li>
-        <li>Planned Jenkins CI/CD, Kubernetes and ArgoCD deployment.</li>
-        <li>AWS EC2 and VPC deployment pending service activation.</li>
-    </ul>
-
-    <details style="margin-bottom: 18px;">
-        <summary style="cursor: pointer; color: var(--accent-text);">
-            Implementation Screenshots
-        </summary>
-
-        <div id="aws-devops-screenshots"
-             style="display: grid; gap: 12px; margin-top: 15px;">
-            <p>Implementation screenshots will be added
-               after validation.</p>
-        </div>
-    </details>
-
-    <div class="tags">
-        <span class="tag">AWS</span>
-        <span class="tag">Docker</span>
-        <span class="tag">Terraform</span>
-        <span class="tag">Ansible</span>
-        <span class="tag">Linux</span>
-        <span class="tag">Git</span>
-    </div>
+<article class="card project-card">
+<h3>Django E-commerce: AWS Deployment Automation</h3>
+<p class="project-desc">Demo deployment on AWS, torn down afterwards to save cost.</p>
+<ul class="styled-list">
+<li>CI with secret scanning, tests and vulnerability gates.</li>
+<li>Images published to Amazon ECR using OIDC.</li>
+<li>ECS Fargate, RDS, ElastiCache and ALB provisioned with Terraform.</li>
+<li>Deployed through GitHub Actions with CloudWatch logs and alarms.</li>
+</ul>
+<p><a href="https://github.com/sanjaikumarask/django-devops" target="_blank" rel="noopener" style="color: var(--accent-text);">Source code</a></p>
+</article>
+<article class="card project-card">
+<h3>Wisecow: Kubernetes Deployment with CI/CD and TLS</h3>
+<p class="project-desc">Containerized application on a kind cluster, served over HTTPS.</p>
+<ul class="styled-list">
+<li>Two replicas of a non-root container with rolling updates.</li>
+<li>GitHub Actions pipeline with GHCR and HTTPS verification.</li>
+<li>Traefik Ingress with a self-signed TLS certificate.</li>
+<li>Resource limits, health probes and a read-only filesystem.</li>
+</ul>
+<p><a href="https://github.com/sanjaikumarask/wisecow" target="_blank" rel="noopener" style="color: var(--accent-text);">Source code</a></p>
 </article>
             </div>
         </div>
